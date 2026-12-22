@@ -1,7 +1,7 @@
 ---
 layout: archive
 permalink: /
-title: "Captian Z and the Treasure of Castle Island"
+title: "Captain Z and the Treasure of Castle Island"
 ---
 
 <div id="ships"></div>
